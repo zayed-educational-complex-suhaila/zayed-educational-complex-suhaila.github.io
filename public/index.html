@@ -40,6 +40,9 @@
   .gate-top { display: flex; align-items: center; gap: 12px; }
   .gate-top img { height: 44px; }
   .gate-top .spacer { flex: 1; }
+  .gate-top .staff-link { font-size: 12px; font-weight: 700; color: var(--muted); text-decoration: none; border: 1px solid var(--line); border-radius: 999px; padding: 5px 14px; white-space: nowrap; flex: none; background: #fff; }
+  .gate-top .staff-link:hover { color: var(--navy); border-color: var(--navy); }
+  .gate-top .lang-switch { flex: none; } .gate-top > img { min-width: 0; object-fit: contain; object-position: right; }
   .gate-card { margin: auto 0; max-width: 520px; width: 100%; align-self: center; padding-top: 24px; }
   .gate-card h2 { font-size: 26px; font-weight: 800; }
   .gate-card .sub { color: var(--muted); margin: 6px 0 20px; }
@@ -86,7 +89,7 @@
   </section>
 
   <section class="gate-form">
-    <div class="gate-top"><img src="assets/school-logo.png" alt="" style="max-width:60%"><span class="spacer"></span>
+    <div class="gate-top"><img src="assets/school-logo.png" alt="" style="max-width:60%"><span class="spacer"></span><a class="staff-link" href="staff.html" data-i18n="staff_link"></a><span class="spacer"></span>
       <div class="lang-switch" role="group" aria-label="Language"><button data-lang="ar">عربي</button><button data-lang="en">English</button></div></div>
 
     <div class="gate-card">
